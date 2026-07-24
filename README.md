@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 # e_commerce_website
 
@@ -83,3 +84,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 //admin email -  admin@test.com
 //admin password - admin123
+=======
+# ecom_supplier
+>>>>>>> 9cdb828848e1160143606b07f6039a5a910de4e1
